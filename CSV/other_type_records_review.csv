@@ -1,0 +1,27 @@
+"type","title","year","journal","doi_clean"
+"GEN","Evaluating machine learning methods in diabetic foot ulcer image analysis. A systematic review","2026","Open Science Framework","10.17605/osf.io/4hvwp"
+"GEN","Artificial Intelligence for Image-Based Assessment of Diabetic Foot Ulcer Characteristics: A Systematic Review","2026","Open Science Framework","10.17605/osf.io/uwy9m"
+"CHAP","Detection of Diabetic Foot Ulcer Using Machine/Deep Learning","2022","CRC Press eBooks","10.1201/9781003230540-7"
+"DATA","Deep learning-based visual feature recognition for chronic diabetic foot ulcers: source data and analysis code","2026","Figshare","10.6084/m9.figshare.34922664"
+"BOOK","Diabetic Foot Ulcers Grand Challenge: Second Challenge, DFUC 2021, Held in Conjunction with MICCAI 2021, Strasbourg, France, September 27, 2021, Proceedings","2022","Lecture Notes in Computer Science","10.1007/978-3-030-94907-5"
+"ABST","1891-LB: DFUCareâ€”SAM powered Segmentation for Enhanced Diabetic Foot Ulcer Analysis Platform","2025","Diabetes","10.2337/db25-1891-lb"
+"GEN","Calibrated Wound Segmentation and Reconstructive Surgical Planning from Clinical Photographs: A Bioinformatic and Deep Learning Study","2026","Open Science Framework","10.17605/osf.io/kv3sp"
+"CHAP","Medicine-Infused Smart Bandages with Integrated Sensors and Image-based Machine Learning Model for Diabetic Foot Ulcer Detection","2025","CRC Press eBooks","10.1201/9781003531050-7"
+"GEN","Artificial intelligence in the clinical follow-up of people with diabetes-related foot ulcers: a scoping review","2026","Open Science Framework","10.17605/osf.io/mwd5q"
+"CHAP","Early Detection of Diabetic Foot Ulcers Using Optical Flowâ€“Based Ensemble Learning CNN Framework","2024","CRC Press eBooks","10.1201/9781003522096-2"
+"ABST","Application of Machine Learning to Predict Healing Trajectories in Chronic Wound Care","2026","Journal of the American Academy of Dermatology","10.1016/j.jaad.2026.04.218"
+"ABST","Using nnU-Net to segment MRI images of the foot in patients with diabetic foot disease","2026","British journal of surgery","10.1093/bjs/znag018.255"
+"THES","Hybrid Transformer-Based Multimodal Medical Image Segmentation with Colour-Space Fusion and Gaussian Random Field Metadata Representations","2026","e-space (Manchester Metropolitan University)","10.83056/mmu.32557446"
+NA,"Diabetic Plantar Foot Segmentation in Active Thermography Using a Two-Stage Adaptive Gamma Transform and a Deep Neural Network.","2023","Sensors (Basel, Switzerland)","10.3390/s23208511"
+NA,"Enhanced Domain Adaptation for Foot Ulcer Segmentation Through Mixing Self-Trained Weak Labels.","2025","Journal of imaging informatics in medicine","10.1007/s10278-024-01193-9"
+NA,"Predicting diabetic peripheral neuropathy through advanced plantar pressure analysis: a machine learning approach.","2025","Scientific reports","10.1038/s41598-025-07774-0"
+NA,"Hybrid deep learning frameworks for enhanced segmentation of diabetic foot ulcers in clinical images.","2026","Frontiers in endocrinology","10.3389/fendo.2026.1986875"
+NA,"An enhanced harmonic densely connected hybrid transformer network architecture for chronic wound segmentation utilising multi-colour space tensor merging.","2025","Computers in biology and medicine","10.1016/j.compbiomed.2025.110172"
+NA,"An attention-guided dense convolutional network for automated diabetic foot ulcer segmentation.","2026","Frontiers in endocrinology","10.3389/fendo.2026.1940557"
+"THES","Desenvolvimento de base de dados de imagens, classes e mensuraÃ§Ã£o de Ãºlceras do pÃ© diabÃ©tico para tÃ©cnicas de classificaÃ§Ã£o e ferramentas de auxÃ­lio a diagnÃ³stico","2020","RIUnB Institutional Repository (University of BrasÃ­lia)",NA
+"THES","System Designs for Diabetic Foot Ulcer Image Assessment","2016","Digital WPI",NA
+"GEN","A Unified Deep Learning Framework For Simultaneous Segmentation And Multiclass Classification Of Chronic Wounds *","2025","Human Biology",NA
+"THES","Diabeettisten jalkojen lÃ¤mpÃ¶kuvien analysointi koneoppimisen menetelmillÃ¤ â€“ prosessikuvaus","2025","Tampere University Institutional Repository (Tampere University)",NA
+"THES","Entwicklung und Evaluation eines YOLO-basierten Deep-Learning-Ansatzes zur automatisierten Multiklassen-Klassifizierung und Vermessung chronischer Wunden in medizinischen Bilddaten","2026","LIBDOC - WestsÃ¤chsische Hochschule Zwickau",NA
+"THES","Multiphoton Microscopy and Deep Learning Neural Networks for the Automated Quantification of In Vivo, Label-Free Optical Biomarkers of Skin Wound Healing","2020","Journal of the Arkansas Academy of Science",NA
+NA,"Advancing Diabetic Foot Ulcer Care: AI and Generative AI Approaches for Classification, Prediction, Segmentation and Detection","2025","Healthcare","10.3390/healthcare13060648"

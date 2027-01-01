@@ -1,0 +1,17 @@
+"indicator","category","count"
+"Cross-dataset validation","Missing",1
+"Cross-dataset validation","No",35
+"Cross-dataset validation","Unclear",20
+"Cross-dataset validation","Yes",11
+"Explainability","Missing",1
+"Explainability","No",49
+"Explainability","Unclear",16
+"Explainability","Yes",1
+"External validation","Missing",1
+"External validation","No",37
+"External validation","Unclear",22
+"External validation","Yes*",7
+"Reproducibility","Missing",1
+"Reproducibility","Unclear",41
+"Reproducibility","Yes",8
+"Reproducibility","Yes (partial)",17
